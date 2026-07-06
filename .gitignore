@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Data files - DO NOT COMMIT
+data/
+*.xlsx
+*.xls
+*.xlsb
+*.csv
+*.zip
+*.db
+*.parquet
+
+# Secrets
+credentials.json
+token.json
+*.key
+*.pem
+*CLAVES*
+*claves*
+
+# Airflow
+airflow/logs/
+logs/
+airflow.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
